@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # Nome(s): Gabriel Martins, Hadassah Teodoro e Ruanytha Miranda - Turma 101.
-# Matrícula(s): não informadas; preencher antes da entrega.
+# Matrícula(s): d202510498, d202520450 e d202520419, respectivamente.
 # Enunciado n: 2.
 #
 # DECLARAÇÃO DE USO DE INTELIGÊNCIA ARTIFICIAL
@@ -11,9 +11,9 @@
 # Pedido: terminar SOMENTE a Parte 1 em Python, autorizado pela professora.
 # Correções realizadas na revisão assistida: caminho do CSV, unidades de IDADE,
 # idade ignorada 999, SEXO=0, dicionário e comentários com resultados reais.
-# Cada integrante deve revisar o código e confirmar, antes de entregar:
-# "Declaro que compreendo todo o código que estou entregando e que sou capaz
-# de explicá-lo oralmente."
+# Declaro que compreendo todo o código que estou entregando e que sou capaz
+# de explicá-lo oralmente.
+# Declaração confirmada pelos três integrantes.
 #
 # Download original: 23/09/2026, confirmado por Gabriel em 04/10/2026.
 # Fonte: SIM/DATASUS, óbitos de residentes em Alagoas, 2025, PRELIMINARES.
